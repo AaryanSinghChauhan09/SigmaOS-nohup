@@ -22,7 +22,11 @@ fn main() -> ExitCode {
     // Redirect stdout/stderr to nohup.out if attached to a terminal
     let mut out = Stdio::inherit();
     if io::stdout().is_terminal() {
-        if let Ok(f) = OpenOptions::new().create(true).append(true).open("nohup.out") {
+        if let Ok(f) = OpenOptions::new()
+            .create(true)
+            .append(true)
+            .open("nohup.out")
+        {
             out = Stdio::from(f.try_clone().unwrap_or(f));
         }
     }
