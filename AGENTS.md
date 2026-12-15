@@ -22,4 +22,10 @@ cargo fmt --check
 
 ## Component notes
 
-- nohup(1)-compatible immune-to-hangup command runner
+- nohup(1)-compatible immune-to-hangup command runner: faithful port
+  of GNU nohup.c — parse_gnu_standard_options_only (unique-prefix long
+  opts, no permutation), nohup.out/$HOME fallback (mode 0600), tty
+  stdin/stdout/stderr redirection matrix, 125/126/127 exit statuses,
+  POSIXLY_CORRECT override. Documented limitation: SIGHUP SIG_IGN
+  disposition requires unsafe sigaction (forbidden); child is spawned
+  and waited on rather than exec'd.
