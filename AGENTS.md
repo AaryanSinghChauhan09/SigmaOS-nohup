@@ -29,3 +29,7 @@ cargo fmt --check
   POSIXLY_CORRECT override. Documented limitation: SIGHUP SIG_IGN
   disposition requires unsafe sigaction (forbidden); child is spawned
   and waited on rather than exec'd.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-nohup-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
