@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nohup-maintenance
-description: Maintain SigmaOS-nohup (system): nohup(1)-compatible immune-to-hangup command runner
+description: "Maintain SigmaOS-nohup (system): nohup(1)-compatible immune-to-hangup command runner"
 ---
 
 # SigmaOS-nohup Maintenance & Parity Skill
